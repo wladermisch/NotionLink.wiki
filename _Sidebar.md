@@ -1,5 +1,5 @@
 * [**Home**](Home)
-* ---
+---
 * **User Guide**
   * [Installation](Installation)
   * [First-Time Setup (Wizard)](First-Time-Setup-(Wizard))
@@ -17,5 +17,4 @@
 
 * **For Developers**
   * [Architecture (v4.3)](Architecture-(v4.3))
-  * [Build Process (PyInstaller)](Build-Process-(PyInstaller))
   * [License & Contributions](License-&-Contributions)
