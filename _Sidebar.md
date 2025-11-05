@@ -4,7 +4,7 @@
   * [Installation](Installation)
   * [First-Time Setup (Wizard)](First-Time-Setup-(Wizard))
   * [Basic Usage (Tray Menu & Dashboard)](Basic-Usage-(Tray-Menu-&-Dashboard))
-  * [Mappings: The Core Feature](Mappings:-The-Core-Feature)
+  * [Mappings: The Core Feature](Mappings)
 
 * **Advanced Topics**
   * [Multi-Device Sync (Google Drive, OneDrive, etc.)](Multi-Device-Sync-(Google-Drive,-OneDrive,-etc.))
