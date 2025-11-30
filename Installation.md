@@ -1,39 +1,27 @@
 # 💾 Installation
 
-You can get NotionLink up and running in two ways. For most people, the first option (using the pre-built `.exe`) is the fastest and easiest method.
+You can get NotionLink up and running in two ways. For most users, the **Binary (.exe)** method is recommended.
 
-## For Users (Recommended, Binary)
+## For Users (Recommended)
 
-This is the recommended method for most users.
+1. **Download:** Go to the [Releases Page](https://github.com/wladermisch/NotionLink/releases) and download the latest `NotionLink_v4.7.exe`.
+2. **Move File:** Place the `.exe` in a **permanent location**.
+   * *Good:* `C:\Program Files\NotionLink\` or `C:\Users\YourName\Tools\NotionLink\`
+   * *Bad:* Do **not** keep it in your `Downloads` folder. The app creates a `config.json` file next to itself; moving the `.exe` later will lose your settings.
+3. **Run:** Double-click `NotionLink.exe`.
+4. **Setup:** On the first launch, the [First-Time Setup (Wizard)](First-Time-Setup-(Wizard)) will open automatically.
 
-1.  Download the latest `NotionLink_vX.X.exe` from the **[Releases Page](https://github.com/wladermisch/NotionLink/releases)**.
-2.  Place the `.exe` in a **permanent location**. This is very important. Good examples are `C:\Program Files\NotionLink\` or `C:\Users\YourName\Tools\NotionLink\`.
-    > **Warning:** Do *not* run it directly from your `Downloads` folder, as the application stores its configuration file (`config.json`) in the same directory. If you move the `.exe` later, it will lose its settings.
-3.  Run `NotionLink.exe`.
-4.  On the first launch, you will be guided by the [First-Time Setup (Wizard)](First-Time-Setup-(Wizard)).
+### ⚠️ Antivirus Warning (False Positive)
+When you first run the app, Windows Defender or your antivirus might flag it as "Unrecognized" or a threat.
+* **Why?** This happens because the app is built with PyInstaller/Nuitka, which bundles Python scripts into an `.exe`. This behavior is often flagged by heuristics.
+* **Fix:** Click **"More Info"** -> **"Run Anyway"**, or add an exception for `NotionLink.exe` in your antivirus settings.
 
-## For Developers (from Source)
+---
 
-If you are a developer and want to run the app directly from the Python source code:
+## For Developers (From Source)
 
-1.  Clone this repository:
-    ```bash
-    git clone [https://github.com/wladermisch/NotionLink.git](https://github.com/wladermisch/NotionLink.git)
-    ```
-2.  Navigate into the folder and create a virtual environment:
-    ```bash
-    cd NotionLink
-    python -m venv .venv
-    ```
-3.  Activate the virtual environment:
-    ```bash
-    .venv\Scripts\activate
-    ```
-4.  Install all required dependencies:
-    ```bash
-    pip install -r requirements.txt
-    ```
-5.  Run the script (using `.pyw` to avoid the console window):
-    ```bash
-    python NotionLink.pyw
-    ```
+If you want to run or modify the Python source code directly:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/wladermisch/NotionLink.git](https://github.com/wladermisch/NotionLink.git)
