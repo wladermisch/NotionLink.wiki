@@ -25,3 +25,20 @@ If you want to run or modify the Python source code directly:
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/wladermisch/NotionLink.git](https://github.com/wladermisch/NotionLink.git)
+
+2. **Create a Virtual Environment:**
+   ```bash
+   cd NotionLink
+   python -m venv .venv
+   .venv\Scripts\activate
+
+3. **Install Dependencies:**
+
+   ```bash
+   pip install -r requirements.txt
+
+4. **Run the App:**
+
+   ```bash
+   # Use .pyw to run without a console window
+   python NotionLink.pyw
