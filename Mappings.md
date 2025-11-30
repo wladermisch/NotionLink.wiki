@@ -1,20 +1,32 @@
 # 🗺️ Mappings: The Core Feature
 
-The most powerful feature of NotionLink is its ability to **automatically** add links for new files to a specific Notion page. To do this, you must set up a "Mapping."
+A "Mapping" connects a folder on your computer to a page in Notion.
+* **Folder:** `C:\Users\You\Documents\ProjectA`
+* **Notion Page:** `Project A Dashboard`
 
-A mapping simply tells the app: "Watch **this** local folder, and when a new file appears, add a link to it on **this** Notion page."
+When you drop a file into the folder, NotionLink detects it and adds a link to the page.
 
-## How to Manage Mappings
+## Creating a Mapping
+1. Open the **Dashboard** or Right-click the tray icon.
+2. Select **Manage Page Mappings** (or Database Mappings).
+3. Click **"Add New Mapping"**.
+4. **Notion Link/ID:** Paste the URL of your Notion page here. The app will try to fetch the page title automatically.
+5. **Synced Folders:** Click "Add Folder" to browse for the local folder you want to watch.
+6. **Filters:**
+   * *Ignore Extensions:* e.g., `*.tmp, *.bak` prevents temporary files from syncing.
+   * *Ignore Files:* Specific filenames to skip.
 
-1.  **Right-click** the tray icon and select **"Manage Folder-Page Mappings"** (or open the Dashboard).
-2.  Click **"Add New Mapping (Folder + Page)"**.
-3.  **Step 1:** Select the **local folder** you want to monitor (e.g., `C:\Users\YourName\Documents\My Project Files`).
-4.  **Step 2:** Go to Notion, open the page you want to sync to, and copy the **URL from your browser**.
-5.  **Step 3:** Paste the **Notion page link** (e.g., `https://www.notion.so/My-Project-Page-a1b2c3d4...`) into the input field.
-6.  Click **"Save"**.
-7.  Repeat for any other folders you want to map.
+## Full Lifecycle Sync (v4.6+)
+In the mapping editor, you will see a checkbox for **"Full Lifecycle Sync"**.
+* **✅ Enabled (Default):**
+    * **Rename:** If you rename a file locally, the link name in Notion updates automatically.
+    * **Delete:** If you delete a file locally, the Notion block is archived (soft deleted).
+    * **Move:** Moving a file to a new folder (if tracked) updates the link path.
+* **❌ Disabled:** Only *new* files are added. Deletions and renames are ignored.
 
-> **IMPORTANT: You Must Restart the App**
-> After you add or change a mapping, you **must restart NotionLink** (Quit and re-open it).
->
-> **Why?** The file watcher (`watchdog`) service needs to be fully re-initialized to start monitoring the new folder paths. A restart ensures this happens correctly.
+## Dynamic Database Properties (v4.6+)
+When mapping to a **Notion Database**, NotionLink can automatically set up the required schema for you.
+1. Select a Database ID in the mapping window.
+2. NotionLink checks for: **Name** (Title), **Link** (URL), **Created** (Date), **Modified** (Date), and **Size (Bytes)** (Number).
+3. If missing, it prompts you to **"Auto-Create Properties"**.
+4. Click Yes, and your database is instantly ready for syncing.
