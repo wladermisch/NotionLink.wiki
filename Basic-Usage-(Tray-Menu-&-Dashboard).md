@@ -1,23 +1,30 @@
-# 🖱️ Basic Usage (Tray Menu & Dashboard)
+# 🎮 Basic Usage (Tray Menu & Dashboard)
 
-NotionLink lives in your Windows system tray (the area next to your clock). You may need to click the small `^` arrow to see it.
+NotionLink runs quietly in your Windows system tray (near the clock).
 
-## The Tray Icon
+## The Dashboard (Left-Click)
+Clicking the tray icon opens the **Main Dashboard**. This command center was completely redesigned in v4.6.
 
-* **Left-Click:** Opens the **Main Dashboard**. This window is the central hub for managing settings, toggling autostart/error reporting, and accessing all actions in one place.
-* **Right-Click:** Opens the traditional **Context Menu** for quick actions.
+### Quick Actions
+* **Convert Path to Link:** Paste a local path (e.g., `D:\Photos\Image.jpg`) to generate a clickable `http://localhost...` link.
+* **Manual Upload:** Trigger a full scan of a mapped folder to upload existing files.
 
+### Status Panel
+The right side of the dashboard shows the app's health:
+* **🟢 Connected:** Everything is working.
+* **🔴 Connection Error:** Internet or API issues. You will see a **"Retry Connection"** button here.
+* **⚪ Offline Mode:** (v4.7+) The app is running locally only. Changes are queued.
 
+### Live Logs
+The bottom right shows a live view of the `notionlink.log`, useful for verifying that files are being detected.
+
+---
 
 ## The Context Menu (Right-Click)
+Right-clicking the tray icon gives you fast access to essentials:
 
-This menu provides quick access to the app's core functions:
-
-* **Notion: [Status]:** Shows your connection status (Green, Red, or Gray). Clicking this will force a re-check of the connection to the Notion API.
-* **Convert Path:** Opens a dialog where you can paste a Windows path (like `C:\...`) and get back a `http://localhost:3030/...` link.
-* **Convert Clipboard Path:** Instantly reads the path in your clipboard, converts it to a `localhost` link, and copies the new link back to your clipboard.
-* **Notion: Start Manual Upload:** Lets you select one of your mapped folders to trigger a "backfill". The app will scan this folder and upload links for *all* files found, skipping any duplicates. See [Manual Backfill](Manual-Backfill-(Start-Manual-Upload)).
-* **Manage Folder-Page Mappings:** Opens the mapping editor. This is the heart of the app. See [Mappings: The Core Feature](Mappings:-The-Core-Feature).
-* **Manage Notion Token:** Opens a dialog to update or change your Notion token.
-* **Start with Windows:** Toggles the autostart feature on or off.
-* **Quit:** Shuts down the application (stops the server and file monitoring).
+* **Notion Status:** Shows connection color. Click to force a status check.
+* **Convert Path to Link:** Opens the conversion tool.
+* **Manage Mappings:** Opens the [Mappings Editor](Mappings:-The-Core-Feature).
+* **Start with Windows:** Toggle autostart on/off.
+* **Quit:** Completely stops the server and background watchers.
