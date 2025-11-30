@@ -1,23 +1,28 @@
 # ⚙️ First-Time Setup (Wizard)
 
-When you launch NotionLink for the very first time, it will detect that it hasn't been configured and will automatically open a setup wizard to guide you.
+When you launch NotionLink for the first time, a Setup Wizard will appear. You must complete this to allow the app to talk to your Notion workspace.
 
-Here is a step-by-step walk-through of that process.
+## Step 1: Create Integration Token
+The app needs a "password" (Token) to access Notion.
+1. Click the **"Open Notion Integrations Page"** button in the wizard (or visit [notion.so/my-integrations](https://www.notion.so/my-integrations)).
+2. Click **"+ New integration"**.
+3. Name it "NotionLink".
+4. Ensure capabilities are set to "Read content" and "Insert content".
+5. **Copy** the "Internal Integration Secret" (it starts with `secret_...`).
 
-1.  **Create Token:** The app needs an "Internal Integration Token" to communicate with your Notion account.
-    * Click the **"Open Notion Integrations Page"** button to go to [your Notion integrations page](https://www.notion.so/my-integrations).
-    * Create a "New integration" (e.g., name it "NotionLink").
-    * Under "Capabilities," ensure it **"Can read content"** and **"Can insert content"**.
-    * Copy the "Internal Integration Token" (it looks like `secret_...`).
-2.  **Paste Token:** Paste the secret token you just copied into the input field in the wizard.
-3.  **Share:** Go to the Notion page(s) you want the app to access.
-    * Click the "..." (ellipsis) menu in the top-right corner.
-    * Click "Add connections".
-    * Find and select the "NotionLink" integration you just created.
-    * **This step is mandatory!** If you don't share the page, the app cannot add links to it.
-4.  **Autostart:** Check this box if you want NotionLink to start automatically when you log into Windows. You can change this later from the tray menu.
-5.  **Error Reporting:** Leave this box checked to help fix bugs. This sends *anonymous* crash reports via Sentry if the app fails. (See [Reporting a Bug](Reporting-a-Bug) for more privacy details).
-6.  **Save and Start:** Click this button. The app will save your token to `config.json` and start the main application in your system tray.
+## Step 2: Paste Token
+Paste the secret token into the input field in the NotionLink Wizard.
 
-> **Security Warning:**
-> Keep your secret token hidden! Never upload your `config.json` file or post your token in issues or any other public place. If you fear your token is compromised, visit the integrations page again to renew it.
+## Step 3: Share Your Page (Crucial!)
+NotionLink cannot see your pages by default. You must explicitly share them.
+1. Open the Notion page you want to sync files to.
+2. Click the **"..." (three dots)** menu in the top-right.
+3. Click **"Add connections"**.
+4. Search for "NotionLink" and select it.
+   *If you skip this, the app will fail with a 404/Not Found error.*
+
+## Step 4: Settings
+* **Autostart:** Check this to start NotionLink automatically with Windows.
+* **Error Reporting:** We recommend leaving this **Checked**. It uses Sentry to send *anonymous* crash reports (no personal data/filenames) to help fix bugs.
+
+Click **"Save and Start Application"**. You are now ready to add mappings!
