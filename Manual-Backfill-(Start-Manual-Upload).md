@@ -6,9 +6,9 @@ As of v4.7, all files in a watched directory is automatically transfered in the 
 **Manual Backfill** forces a scan of an entire folder to upload everything.
 
 ## When to use it
-~~1. **Initial Setup:** You just mapped a folder that already contains 500 files.~~
-~~2. **After Downtime:** You added files while NotionLink was closed.~~
-3. **Troubleshooting:** You suspect a file was missed.
+* ~~1. **Initial Setup:** You just mapped a folder that already contains 500 files.~~
+* ~~2. **After Downtime:** You added files while NotionLink was closed.~~
+* 3. **Troubleshooting:** You suspect a file was missed.
 
 ## How to use it
 1. Open the Dashboard or Tray Menu.
